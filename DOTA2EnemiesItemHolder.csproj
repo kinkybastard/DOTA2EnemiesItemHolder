@@ -1,0 +1,29 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="RESOURCES\CinzelFont\Cinzel-Black.ttf" />
+    <None Remove="RESOURCES\CinzelFont\Cinzel-Bold.ttf" />
+    <None Remove="RESOURCES\CinzelFont\Cinzel-ExtraBold.ttf" />
+    <None Remove="RESOURCES\CinzelFont\Cinzel-Medium.ttf" />
+    <None Remove="RESOURCES\CinzelFont\Cinzel-Regular.ttf" />
+    <None Remove="RESOURCES\CinzelFont\Cinzel-SemiBold.ttf" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="RESOURCES\CinzelFont\Cinzel-Black.ttf" />
+    <Resource Include="RESOURCES\CinzelFont\Cinzel-Bold.ttf" />
+    <Resource Include="RESOURCES\CinzelFont\Cinzel-ExtraBold.ttf" />
+    <Resource Include="RESOURCES\CinzelFont\Cinzel-Medium.ttf" />
+    <Resource Include="RESOURCES\CinzelFont\Cinzel-Regular.ttf" />
+    <Resource Include="RESOURCES\CinzelFont\Cinzel-SemiBold.ttf" />
+  </ItemGroup>
+
+</Project>

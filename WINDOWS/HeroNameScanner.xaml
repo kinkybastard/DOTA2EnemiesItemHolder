@@ -1,0 +1,23 @@
+﻿<Window x:Class="DOTA2EnemiesItemHolder.WINDOWS.HeroNameScanner"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:DOTA2EnemiesItemHolder.WINDOWS"
+        mc:Ignorable="d"
+        Title="HeroNameScanner" Height="44" Width="160"
+        Topmost="True" AllowsTransparency="True" WindowStyle="None" ResizeMode="CanResizeWithGrip">
+
+    <Window.Background>
+        <SolidColorBrush Opacity="0"/>
+    </Window.Background>
+
+    <Grid>
+        <!-- Верхняя панель -->
+        <Grid VerticalAlignment="Top" Height="24" Background="#282828" MouseDown="Grid_MouseDown"/>
+        
+        <!-- Имя персонажа -->
+        <Border Margin="0,24,0,0" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" BorderBrush="OrangeRed" BorderThickness="1"/>
+        
+    </Grid>
+</Window>

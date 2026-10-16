@@ -1,0 +1,80 @@
+﻿<Window x:Class="DOTA2EnemiesItemHolder.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:DOTA2EnemiesItemHolder"
+        mc:Ignorable="d"
+        
+        FontFamily="pack://application:,,,/RESOURCES/CinzelFont/#Cinzel"
+        
+        AllowsTransparency="True"
+        WindowStyle="None"
+        Topmost="True"
+
+        Width="400"
+        Height="200"
+        
+        BorderThickness="1"
+        BorderBrush="SaddleBrown"
+        Background="#1A1A1A"
+        
+        Title="EnemiesItemHolder">
+
+    <Grid>
+        <!-- ВЕРХНЯЯ ПАНЕЛЬ -->
+        <Grid VerticalAlignment="Top" Height="40" Background="#282828" MouseDown="Grid_MouseDown">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="280"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Кнопки выбора стороны -->
+            <StackPanel Grid.Column="0" Orientation="Horizontal"
+                        HorizontalAlignment="Left"
+                        VerticalAlignment="Center"
+                        Margin="5,3,5,3">
+
+                <Button Background="#1A1A1A" BorderThickness="0.5" Height="30" Width="100" Foreground="White" Content="Radiant" Margin="0,0,20,0"/>
+                <Button Background="#1A1A1A" BorderThickness="0.5" Height="30" Width="100" Foreground="White" Content="Dire"/>
+
+            </StackPanel>
+
+            <!-- Панель кнопок управления -->
+            <StackPanel Grid.Column="1" Orientation="Horizontal" 
+                        HorizontalAlignment="Right"
+                        VerticalAlignment="Center"
+                        Margin="0,3,5,3">
+
+                <!-- Перезапуск -->
+                <Button Background="Transparent" BorderBrush="Transparent" Padding="5" Margin="0,2,1,0">
+                    <Viewbox Stretch="Uniform" VerticalAlignment="Center" HorizontalAlignment="Center">
+                        <Canvas Width="16" Height="16">
+                            <Path Fill="White" Data="M8,3 A5,5 0 1 0 12.546,5.914 A0.5,0.5 0 0 1 13.454,5.5 A6,6 0 1 1 8,2"/>
+                            <Path Fill="White" Data="M8,4.466 V0.534 A0.25,0.25 0 0 1 8.41,0.342 L10.77,2.308 A0.12,0.1 0 0 1 10.77,2.692 L8.41,4.658 A0.25,0.25 0 0 1 8,4.466"/>
+                        </Canvas>
+                    </Viewbox>
+                </Button>
+
+                <!-- Настройки -->
+                <Button Background="Transparent" BorderBrush="Transparent" Padding="7" Margin="0,0,0,0">
+                    <Viewbox Stretch="Uniform" VerticalAlignment="Center" HorizontalAlignment="Center">
+                        <Canvas Width="16" Height="16">
+                            <Path Fill="White" Data="M8,4.754 A3.246,3.246 0 1 0 8,11.246 3.246,3.246 0 0 0 8,4.754 M5.754,8 A2.246,2.246 0 1 1 10.246,8 2.246,2.246 0 0 1 5.754,8"/>
+                            <Path Fill="White" Data="M9.796,1.343c-.527-1.79-3.065-1.79-3.592,0l-.094,.319a.873,.873 0 0 1-1.255,.52l-.292,-.16c-1.64,-.892-3.433,.902-2.54,2.541l.159,.292a.873,.873 0 0 1-.52,1.255l-.319,.094c-1.79,.527-1.79,3.065,0,3.592l.319,.094a.873,.873 0 0 1 .52,1.255l-.16,.292c-.892,1.64,.901,3.434,2.541,2.54l.292,-.159a.873,.873 0 0 1 1.255,.52l.094,.319c.527,1.79,3.065,1.79,3.592,0l.094,-.319a.873,.873 0 0 1 1.255,-.52l.292,.16c1.64,.893,3.434,-.902,2.54,-2.541l-.159,-.292a.873,.873 0 0 1 .52,-1.255l.319,-.094c1.79,-.527,1.79,-3.065,0,-3.592l-.319,-.094a.873,.873 0 0 1-.52,-1.255l.16,-.292c.893,-1.64,-.902,-3.433,-2.541,-2.54l-.292,.159a.873,.873 0 0 1-1.255,-.52zm-2.633,.283c.246,-.835,1.428,-.835,1.674,0l.094,.319a1.873,1.873 0 0 0,2.693,1.115l.291,-.16c.764,-.415,1.6,.42,1.184,1.185l-.159,.292a1.873,1.873 0 0 0,1.116,2.692l.318,.094c.835,.246,.835,1.428,0,1.674l-.319,.094a1.873,1.873 0 0 0,-1.115,2.693l.16,.291c.415,.764,-.42,1.6,-1.185,1.184l-.291,-.159a1.873,1.873 0 0 0,-2.693,1.116l-.094,.318c-.246,.835-1.428,.835-1.674,0l-.094,-.319a1.873,1.873 0 0 0,-2.692,-1.115l-.292,.16c-.764,.415-1.6,-.42,-1.184,-1.185l.159,-.291A1.873,1.873 0 0 0,1.945,8.93l-.319,-.094c-.835,-.246,-.835,-1.428,0,-1.674l.319,-.094A1.873,1.873 0 0 0,3.06,4.377l-.16,-.292c-.415,-.764,.42,-1.6,1.185,-1.184l.292,.159a1.873,1.873 0 0 0,2.692,-1.115z"/>
+                        </Canvas>
+                    </Viewbox>
+                </Button>
+
+                <!-- Выход -->
+                <Button Background="Transparent" BorderBrush="Transparent" Padding="-1">
+                    <Viewbox Stretch="Uniform" VerticalAlignment="Center" HorizontalAlignment="Center">
+                        <Canvas Width="16" Height="16">
+                            <Path Fill="White" Data="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708"/>
+                        </Canvas>
+                    </Viewbox>
+                </Button>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Window>
