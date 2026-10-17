@@ -18,6 +18,12 @@
   </ItemGroup>
 
   <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="10.0.13" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="10.0.13" />
+  </ItemGroup>
+
+  <ItemGroup>
     <Resource Include="RESOURCES\CinzelFont\Cinzel-Black.ttf" />
     <Resource Include="RESOURCES\CinzelFont\Cinzel-Bold.ttf" />
     <Resource Include="RESOURCES\CinzelFont\Cinzel-ExtraBold.ttf" />

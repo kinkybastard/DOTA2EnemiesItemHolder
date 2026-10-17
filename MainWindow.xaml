@@ -5,10 +5,11 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:DOTA2EnemiesItemHolder"
         mc:Ignorable="d"
-        
+
         FontFamily="pack://application:,,,/RESOURCES/CinzelFont/#Cinzel"
         
         AllowsTransparency="True"
+        
         WindowStyle="None"
         Topmost="True"
 
@@ -35,8 +36,8 @@
                         VerticalAlignment="Center"
                         Margin="5,3,5,3">
 
-                <Button Background="#1A1A1A" BorderThickness="0.5" Height="30" Width="100" Foreground="White" Content="Radiant" Margin="0,0,20,0"/>
-                <Button Background="#1A1A1A" BorderThickness="0.5" Height="30" Width="100" Foreground="White" Content="Dire"/>
+                <Button Background="#1A1A1A" BorderThickness="0.5" Height="30" Width="100" Foreground="White" Content="Enemies" Margin="0,0,20,0"/>
+                <Button Background="#1A1A1A" BorderThickness="0.5" Height="30" Width="100" Foreground="White" Content="Allies"/>
 
             </StackPanel>
 
@@ -57,7 +58,7 @@
                 </Button>
 
                 <!-- Настройки -->
-                <Button Background="Transparent" BorderBrush="Transparent" Padding="7" Margin="0,0,0,0">
+                <Button Background="Transparent" BorderBrush="Transparent" Padding="7" Margin="0,0,0,0" Click="BU_OpenSettingsPage">
                     <Viewbox Stretch="Uniform" VerticalAlignment="Center" HorizontalAlignment="Center">
                         <Canvas Width="16" Height="16">
                             <Path Fill="White" Data="M8,4.754 A3.246,3.246 0 1 0 8,11.246 3.246,3.246 0 0 0 8,4.754 M5.754,8 A2.246,2.246 0 1 1 10.246,8 2.246,2.246 0 0 1 5.754,8"/>
@@ -67,7 +68,7 @@
                 </Button>
 
                 <!-- Выход -->
-                <Button Background="Transparent" BorderBrush="Transparent" Padding="-1">
+                <Button Background="Transparent" BorderBrush="Transparent" Padding="-1" Click="BU_CloseApp">
                     <Viewbox Stretch="Uniform" VerticalAlignment="Center" HorizontalAlignment="Center">
                         <Canvas Width="16" Height="16">
                             <Path Fill="White" Data="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708"/>
@@ -76,5 +77,11 @@
                 </Button>
             </StackPanel>
         </Grid>
+
+        <!-- СТРАНИЦЫ -->
+        <Grid Margin="0,40,0,0">
+            <Frame x:Name="CurrentPage"/>
+        </Grid>
+
     </Grid>
 </Window>
