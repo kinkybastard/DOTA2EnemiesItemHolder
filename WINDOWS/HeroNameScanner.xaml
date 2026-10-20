@@ -17,7 +17,7 @@
         <Grid VerticalAlignment="Top" Height="24" Background="#282828" MouseDown="Grid_MouseDown"/>
         
         <!-- Имя персонажа -->
-        <Border Margin="0,24,0,0" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" BorderBrush="OrangeRed" BorderThickness="1"/>
+        <Border x:Name="BorderHeroName" Margin="0,24,0,0" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" BorderBrush="OrangeRed" BorderThickness="1"/>
         
     </Grid>
 </Window>

@@ -4,11 +4,11 @@ namespace DOTA2EnemiesItemHolder.PAGES
 {
     public partial class SettingsPage : Page
     {
-        public SettingsPage(MainWindow mainWindow)
+        public SettingsPage(MainWindowVM mainWindowVM)
         {
             InitializeComponent();
 
-            DataContext = new SettingsPageVM(mainWindow);
+            DataContext = new SettingsPageVM(mainWindowVM);
         }
     }
 }

@@ -30,12 +30,12 @@
                 <RowDefinition Height="*"/>
             </Grid.RowDefinitions>
 
-            <Border x:Name="InventorySlot1" BorderBrush="OrangeRed" BorderThickness="1" Grid.Column="0" Grid.Row="0"/>
-            <Border x:Name="InventorySlot2" BorderBrush="OrangeRed" BorderThickness="1" Grid.Column="1" Grid.Row="0"/>
-            <Border x:Name="InventorySlot3" BorderBrush="OrangeRed" BorderThickness="1" Grid.Column="2" Grid.Row="0"/>
-            <Border x:Name="InventorySlot4" BorderBrush="OrangeRed" BorderThickness="1" Grid.Column="0" Grid.Row="1"/>
-            <Border x:Name="InventorySlot5" BorderBrush="OrangeRed" BorderThickness="1" Grid.Column="1" Grid.Row="1"/>
-            <Border x:Name="InventorySlot6" BorderBrush="OrangeRed" BorderThickness="1" Grid.Column="2" Grid.Row="1"/>
+            <Border x:Name="BorderInventorySlot1" BorderBrush="OrangeRed" BorderThickness="1" Grid.Column="0" Grid.Row="0"/>
+            <Border x:Name="BorderInventorySlot2" BorderBrush="OrangeRed" BorderThickness="1" Grid.Column="1" Grid.Row="0"/>
+            <Border x:Name="BorderInventorySlot3" BorderBrush="OrangeRed" BorderThickness="1" Grid.Column="2" Grid.Row="0"/>
+            <Border x:Name="BorderInventorySlot4" BorderBrush="OrangeRed" BorderThickness="1" Grid.Column="0" Grid.Row="1"/>
+            <Border x:Name="BorderInventorySlot5" BorderBrush="OrangeRed" BorderThickness="1" Grid.Column="1" Grid.Row="1"/>
+            <Border x:Name="BorderInventorySlot6" BorderBrush="OrangeRed" BorderThickness="1" Grid.Column="2" Grid.Row="1"/>
 
         </Grid>
     </Grid>

@@ -5,13 +5,18 @@ namespace DOTA2EnemiesItemHolder
 {
     public partial class MainWindow : Window
     {
+        // Страница настроек
         private readonly PAGES.SettingsPage _settingsPage;
+        private readonly MainWindowVM _mainWindowVM;
 
         public MainWindow()
         {
             InitializeComponent();
 
-            _settingsPage = new PAGES.SettingsPage(this);
+           _mainWindowVM = new MainWindowVM();
+            _settingsPage = new PAGES.SettingsPage(_mainWindowVM);
+
+            DataContext = _mainWindowVM;
         }
 
         // Возможность двигать приложения за верхнюю панель

@@ -9,18 +9,1569 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove="IMAGES\heroes\abaddon.png" />
+    <None Remove="IMAGES\heroes\alchemist.png" />
+    <None Remove="IMAGES\heroes\ancient_apparition.png" />
+    <None Remove="IMAGES\heroes\antimage.png" />
+    <None Remove="IMAGES\heroes\arc_warden.png" />
+    <None Remove="IMAGES\heroes\axe.png" />
+    <None Remove="IMAGES\heroes\bane.png" />
+    <None Remove="IMAGES\heroes\batrider.png" />
+    <None Remove="IMAGES\heroes\beastmaster.png" />
+    <None Remove="IMAGES\heroes\bloodseeker.png" />
+    <None Remove="IMAGES\heroes\bounty_hunter.png" />
+    <None Remove="IMAGES\heroes\brewmaster.png" />
+    <None Remove="IMAGES\heroes\bristleback.png" />
+    <None Remove="IMAGES\heroes\broodmother.png" />
+    <None Remove="IMAGES\heroes\chaos_knight.png" />
+    <None Remove="IMAGES\heroes\chen.png" />
+    <None Remove="IMAGES\heroes\clinkz.png" />
+    <None Remove="IMAGES\heroes\clockwerk.png" />
+    <None Remove="IMAGES\heroes\crystal_maiden.png" />
+    <None Remove="IMAGES\heroes\dark_seer.png" />
+    <None Remove="IMAGES\heroes\dark_willow.png" />
+    <None Remove="IMAGES\heroes\dawnbreaker.png" />
+    <None Remove="IMAGES\heroes\dazzle.png" />
+    <None Remove="IMAGES\heroes\death_prophet.png" />
+    <None Remove="IMAGES\heroes\disruptor.png" />
+    <None Remove="IMAGES\heroes\doom.png" />
+    <None Remove="IMAGES\heroes\dragon_knight.png" />
+    <None Remove="IMAGES\heroes\drow_ranger.png" />
+    <None Remove="IMAGES\heroes\earthshaker.png" />
+    <None Remove="IMAGES\heroes\earth_spirit.png" />
+    <None Remove="IMAGES\heroes\elder_titan.png" />
+    <None Remove="IMAGES\heroes\ember_spirit.png" />
+    <None Remove="IMAGES\heroes\enchantress.png" />
+    <None Remove="IMAGES\heroes\enigma.png" />
+    <None Remove="IMAGES\heroes\faceless_void.png" />
+    <None Remove="IMAGES\heroes\grimstroke.png" />
+    <None Remove="IMAGES\heroes\gyrocopter.png" />
+    <None Remove="IMAGES\heroes\hoodwink.png" />
+    <None Remove="IMAGES\heroes\huskar.png" />
+    <None Remove="IMAGES\heroes\invoker.png" />
+    <None Remove="IMAGES\heroes\io.png" />
+    <None Remove="IMAGES\heroes\jakiro.png" />
+    <None Remove="IMAGES\heroes\juggernaut.png" />
+    <None Remove="IMAGES\heroes\keeper_of_the_light.png" />
+    <None Remove="IMAGES\heroes\kez.png" />
+    <None Remove="IMAGES\heroes\kunkka.png" />
+    <None Remove="IMAGES\heroes\largo.png" />
+    <None Remove="IMAGES\heroes\legion_commander.png" />
+    <None Remove="IMAGES\heroes\leshrac.png" />
+    <None Remove="IMAGES\heroes\lich.png" />
+    <None Remove="IMAGES\heroes\lifestealer.png" />
+    <None Remove="IMAGES\heroes\lina.png" />
+    <None Remove="IMAGES\heroes\lion.png" />
+    <None Remove="IMAGES\heroes\lone_druid.png" />
+    <None Remove="IMAGES\heroes\luna.png" />
+    <None Remove="IMAGES\heroes\lycan.png" />
+    <None Remove="IMAGES\heroes\magnus.png" />
+    <None Remove="IMAGES\heroes\marci.png" />
+    <None Remove="IMAGES\heroes\mars.png" />
+    <None Remove="IMAGES\heroes\medusa.png" />
+    <None Remove="IMAGES\heroes\meepo.png" />
+    <None Remove="IMAGES\heroes\mirana.png" />
+    <None Remove="IMAGES\heroes\monkey_king.png" />
+    <None Remove="IMAGES\heroes\morphling.png" />
+    <None Remove="IMAGES\heroes\muerta.png" />
+    <None Remove="IMAGES\heroes\naga_siren.png" />
+    <None Remove="IMAGES\heroes\necrophos.png" />
+    <None Remove="IMAGES\heroes\night_stalker.png" />
+    <None Remove="IMAGES\heroes\nyx_assassin.png" />
+    <None Remove="IMAGES\heroes\ogre_magi.png" />
+    <None Remove="IMAGES\heroes\omniknight.png" />
+    <None Remove="IMAGES\heroes\oracle.png" />
+    <None Remove="IMAGES\heroes\outworld_destroyer.png" />
+    <None Remove="IMAGES\heroes\pangolier.png" />
+    <None Remove="IMAGES\heroes\phantom_assassin.png" />
+    <None Remove="IMAGES\heroes\phantom_lancer.png" />
+    <None Remove="IMAGES\heroes\phoenix.png" />
+    <None Remove="IMAGES\heroes\primal_beast.png" />
+    <None Remove="IMAGES\heroes\puck.png" />
+    <None Remove="IMAGES\heroes\pudge.png" />
+    <None Remove="IMAGES\heroes\pugna.png" />
+    <None Remove="IMAGES\heroes\queen_of_pain.png" />
+    <None Remove="IMAGES\heroes\razor.png" />
+    <None Remove="IMAGES\heroes\riki.png" />
+    <None Remove="IMAGES\heroes\ringmaster.png" />
+    <None Remove="IMAGES\heroes\rubick.png" />
+    <None Remove="IMAGES\heroes\sand_king.png" />
+    <None Remove="IMAGES\heroes\shadow_demon.png" />
+    <None Remove="IMAGES\heroes\shadow_fiend.png" />
+    <None Remove="IMAGES\heroes\shadow_shaman.png" />
+    <None Remove="IMAGES\heroes\silencer.png" />
+    <None Remove="IMAGES\heroes\skywrath_mage.png" />
+    <None Remove="IMAGES\heroes\slardar.png" />
+    <None Remove="IMAGES\heroes\slark.png" />
+    <None Remove="IMAGES\heroes\snapfire.png" />
+    <None Remove="IMAGES\heroes\sniper.png" />
+    <None Remove="IMAGES\heroes\spectre.png" />
+    <None Remove="IMAGES\heroes\spirit_breaker.png" />
+    <None Remove="IMAGES\heroes\storm_spirit.png" />
+    <None Remove="IMAGES\heroes\sven.png" />
+    <None Remove="IMAGES\heroes\techies.png" />
+    <None Remove="IMAGES\heroes\templar_assassin.png" />
+    <None Remove="IMAGES\heroes\terrorblade.png" />
+    <None Remove="IMAGES\heroes\tidehunter.png" />
+    <None Remove="IMAGES\heroes\timbersaw.png" />
+    <None Remove="IMAGES\heroes\tinker.png" />
+    <None Remove="IMAGES\heroes\tiny.png" />
+    <None Remove="IMAGES\heroes\treant_protector.png" />
+    <None Remove="IMAGES\heroes\troll_warlord.png" />
+    <None Remove="IMAGES\heroes\tusk.png" />
+    <None Remove="IMAGES\heroes\underlord.png" />
+    <None Remove="IMAGES\heroes\undying.png" />
+    <None Remove="IMAGES\heroes\ursa.png" />
+    <None Remove="IMAGES\heroes\vengeful_spirit.png" />
+    <None Remove="IMAGES\heroes\venomancer.png" />
+    <None Remove="IMAGES\heroes\viper.png" />
+    <None Remove="IMAGES\heroes\visage.png" />
+    <None Remove="IMAGES\heroes\void_spirit.png" />
+    <None Remove="IMAGES\heroes\warlock.png" />
+    <None Remove="IMAGES\heroes\weaver.png" />
+    <None Remove="IMAGES\heroes\windranger.png" />
+    <None Remove="IMAGES\heroes\winter_wyvern.png" />
+    <None Remove="IMAGES\heroes\witch_doctor.png" />
+    <None Remove="IMAGES\heroes\wraith_king.png" />
+    <None Remove="IMAGES\heroes\zeus.png" />
+    <None Remove="IMAGES\items\abyssal_blade.png" />
+    <None Remove="IMAGES\items\aegis.png" />
+    <None Remove="IMAGES\items\aeon_disk.png" />
+    <None Remove="IMAGES\items\aether_lens.png" />
+    <None Remove="IMAGES\items\aghanims_scepter.png" />
+    <None Remove="IMAGES\items\aghanims_scepter_2.png" />
+    <None Remove="IMAGES\items\aghanims_scepter_3.png" />
+    <None Remove="IMAGES\items\aghanims_scepter_4.png" />
+    <None Remove="IMAGES\items\arcane_blink.png" />
+    <None Remove="IMAGES\items\arcane_boots.png" />
+    <None Remove="IMAGES\items\armlet_of_mordiggian.png" />
+    <None Remove="IMAGES\items\armlet_of_mordiggian_2.png" />
+    <None Remove="IMAGES\items\assault_cuirass.png" />
+    <None Remove="IMAGES\items\band_of_elvenskin.png" />
+    <None Remove="IMAGES\items\battle_fury.png" />
+    <None Remove="IMAGES\items\belt_of_strength.png" />
+    <None Remove="IMAGES\items\black_king_bar.png" />
+    <None Remove="IMAGES\items\blades_of_attack.png" />
+    <None Remove="IMAGES\items\blade_mail.png" />
+    <None Remove="IMAGES\items\blade_mail_2.png" />
+    <None Remove="IMAGES\items\blade_mail_3.png" />
+    <None Remove="IMAGES\items\blade_mail_4.png" />
+    <None Remove="IMAGES\items\blade_of_alacrity.png" />
+    <None Remove="IMAGES\items\blight_stone.png" />
+    <None Remove="IMAGES\items\blink_dagger.png" />
+    <None Remove="IMAGES\items\blitz_knuckles.png" />
+    <None Remove="IMAGES\items\bloodstone.png" />
+    <None Remove="IMAGES\items\bloodthorn.png" />
+    <None Remove="IMAGES\items\blood_grenade.png" />
+    <None Remove="IMAGES\items\boots_of_bearing.png" />
+    <None Remove="IMAGES\items\boots_of_elves.png" />
+    <None Remove="IMAGES\items\boots_of_speed.png" />
+    <None Remove="IMAGES\items\boots_of_travel.png" />
+    <None Remove="IMAGES\items\boots_of_travel_2.png" />
+    <None Remove="IMAGES\items\boots_of_travel_3.png" />
+    <None Remove="IMAGES\items\bottle.png" />
+    <None Remove="IMAGES\items\bottle_arcane.png" />
+    <None Remove="IMAGES\items\bottle_bounty.png" />
+    <None Remove="IMAGES\items\bottle_doubledamage.png" />
+    <None Remove="IMAGES\items\bottle_empty.png" />
+    <None Remove="IMAGES\items\bottle_haste.png" />
+    <None Remove="IMAGES\items\bottle_illusion.png" />
+    <None Remove="IMAGES\items\bottle_invisibility.png" />
+    <None Remove="IMAGES\items\bottle_medium.png" />
+    <None Remove="IMAGES\items\bottle_regeneration.png" />
+    <None Remove="IMAGES\items\bottle_shield.png" />
+    <None Remove="IMAGES\items\bottle_small.png" />
+    <None Remove="IMAGES\items\bottle_water.png" />
+    <None Remove="IMAGES\items\bottle_xp.png" />
+    <None Remove="IMAGES\items\bracer.png" />
+    <None Remove="IMAGES\items\broadsword.png" />
+    <None Remove="IMAGES\items\buckler.png" />
+    <None Remove="IMAGES\items\butterfly.png" />
+    <None Remove="IMAGES\items\chainmail.png" />
+    <None Remove="IMAGES\items\chasm_stone.png" />
+    <None Remove="IMAGES\items\cheese.png" />
+    <None Remove="IMAGES\items\circlet.png" />
+    <None Remove="IMAGES\items\clarity.png" />
+    <None Remove="IMAGES\items\claymore.png" />
+    <None Remove="IMAGES\items\cloak.png" />
+    <None Remove="IMAGES\items\consecrated_wraps.png" />
+    <None Remove="IMAGES\items\cornucopia.png" />
+    <None Remove="IMAGES\items\crellas_crozier.png" />
+    <None Remove="IMAGES\items\crimson_guard.png" />
+    <None Remove="IMAGES\items\crown.png" />
+    <None Remove="IMAGES\items\crystalys.png" />
+    <None Remove="IMAGES\items\daedalus.png" />
+    <None Remove="IMAGES\items\daedalus_2.png" />
+    <None Remove="IMAGES\items\daedalus_3.png" />
+    <None Remove="IMAGES\items\dagon.png" />
+    <None Remove="IMAGES\items\dagon_2.png" />
+    <None Remove="IMAGES\items\dagon_3.png" />
+    <None Remove="IMAGES\items\dagon_4.png" />
+    <None Remove="IMAGES\items\dagon_5.png" />
+    <None Remove="IMAGES\items\demon_edge.png" />
+    <None Remove="IMAGES\items\desolator.png" />
+    <None Remove="IMAGES\items\diadem.png" />
+    <None Remove="IMAGES\items\diffusal_blade.png" />
+    <None Remove="IMAGES\items\disperser.png" />
+    <None Remove="IMAGES\items\divine_rapier.png" />
+    <None Remove="IMAGES\items\divine_rapier_alt.png" />
+    <None Remove="IMAGES\items\dragon_lance.png" />
+    <None Remove="IMAGES\items\drum_of_endurance.png" />
+    <None Remove="IMAGES\items\dust.png" />
+    <None Remove="IMAGES\items\eaglesong.png" />
+    <None Remove="IMAGES\items\echo_sabre.png" />
+    <None Remove="IMAGES\items\enchanted_mango.png" />
+    <None Remove="IMAGES\items\energy_booster.png" />
+    <None Remove="IMAGES\items\essence_distiller.png" />
+    <None Remove="IMAGES\items\eternal_shroud.png" />
+    <None Remove="IMAGES\items\ethereal_blade.png" />
+    <None Remove="IMAGES\items\eul.png" />
+    <None Remove="IMAGES\items\eul_2.png" />
+    <None Remove="IMAGES\items\eul_3.png" />
+    <None Remove="IMAGES\items\eul_4.png" />
+    <None Remove="IMAGES\items\eul_5.png" />
+    <None Remove="IMAGES\items\faerie_fire.png" />
+    <None Remove="IMAGES\items\falcon_blade.png" />
+    <None Remove="IMAGES\items\fluffy_hat.png" />
+    <None Remove="IMAGES\items\force_staff.png" />
+    <None Remove="IMAGES\items\force_staff_2.png" />
+    <None Remove="IMAGES\items\force_staff_3.png" />
+    <None Remove="IMAGES\items\force_staff_4.png" />
+    <None Remove="IMAGES\items\force_staff_5.png" />
+    <None Remove="IMAGES\items\force_staff_6.png" />
+    <None Remove="IMAGES\items\gauntlets_of_strength.png" />
+    <None Remove="IMAGES\items\gem_of_true_sight.png" />
+    <None Remove="IMAGES\items\ghost_scepter.png" />
+    <None Remove="IMAGES\items\gleipnir.png" />
+    <None Remove="IMAGES\items\glimmer_cape.png" />
+    <None Remove="IMAGES\items\gloves_of_haste.png" />
+    <None Remove="IMAGES\items\greater_healing_lotus.png" />
+    <None Remove="IMAGES\items\great_healing_lotus.png" />
+    <None Remove="IMAGES\items\guardian_greaves.png" />
+    <None Remove="IMAGES\items\hand_of_midas.png" />
+    <None Remove="IMAGES\items\hand_of_midas_2.png" />
+    <None Remove="IMAGES\items\harpoon.png" />
+    <None Remove="IMAGES\items\headdress.png" />
+    <None Remove="IMAGES\items\healing_lotus.png" />
+    <None Remove="IMAGES\items\healing_salve.png" />
+    <None Remove="IMAGES\items\heart_of_tarrasque.png" />
+    <None Remove="IMAGES\items\heavens_halberd.png" />
+    <None Remove="IMAGES\items\helm_of_iron_will.png" />
+    <None Remove="IMAGES\items\helm_of_the_dominator.png" />
+    <None Remove="IMAGES\items\helm_of_the_overlord.png" />
+    <None Remove="IMAGES\items\holy_locket.png" />
+    <None Remove="IMAGES\items\hurricane_pike.png" />
+    <None Remove="IMAGES\items\hurricane_pike_2.png" />
+    <None Remove="IMAGES\items\hurricane_pike_3.png" />
+    <None Remove="IMAGES\items\hydras_breath.png" />
+    <None Remove="IMAGES\items\hyperstone.png" />
+    <None Remove="IMAGES\items\infused_raindrop.png" />
+    <None Remove="IMAGES\items\iron_branch.png" />
+    <None Remove="IMAGES\items\javelin.png" />
+    <None Remove="IMAGES\items\kaya.png" />
+    <None Remove="IMAGES\items\kaya_and_sange.png" />
+    <None Remove="IMAGES\items\khanda.png" />
+    <None Remove="IMAGES\items\linkens_sphere.png" />
+    <None Remove="IMAGES\items\lotus_orb.png" />
+    <None Remove="IMAGES\items\maelstrom.png" />
+    <None Remove="IMAGES\items\maelstrom_2.png" />
+    <None Remove="IMAGES\items\maelstrom_3.png" />
+    <None Remove="IMAGES\items\mage_slayer.png" />
+    <None Remove="IMAGES\items\magic_stick.png" />
+    <None Remove="IMAGES\items\magic_wand.png" />
+    <None Remove="IMAGES\items\manta_style.png" />
+    <None Remove="IMAGES\items\manta_style_2.png" />
+    <None Remove="IMAGES\items\mantle_of_intelligence.png" />
+    <None Remove="IMAGES\items\mask_of_madness.png" />
+    <None Remove="IMAGES\items\mask_of_madness_2.png" />
+    <None Remove="IMAGES\items\mask_of_madness_3.png" />
+    <None Remove="IMAGES\items\mekansm.png" />
+    <None Remove="IMAGES\items\meteor_hammer.png" />
+    <None Remove="IMAGES\items\mithril_hammer.png" />
+    <None Remove="IMAGES\items\mjollnir.png" />
+    <None Remove="IMAGES\items\mjollnir_2.png" />
+    <None Remove="IMAGES\items\mjollnir_3.png" />
+    <None Remove="IMAGES\items\monkey_king_bar.png" />
+    <None Remove="IMAGES\items\moon_shard.png" />
+    <None Remove="IMAGES\items\morbid_mask.png" />
+    <None Remove="IMAGES\items\mystic_staff.png" />
+    <None Remove="IMAGES\items\nullifier.png" />
+    <None Remove="IMAGES\items\null_talisman.png" />
+    <None Remove="IMAGES\items\oblivion_staff.png" />
+    <None Remove="IMAGES\items\octarine_core.png" />
+    <None Remove="IMAGES\items\ogre_axe.png" />
+    <None Remove="IMAGES\items\orb_of_blight.png" />
+    <None Remove="IMAGES\items\orb_of_corrosion.png" />
+    <None Remove="IMAGES\items\orb_of_frost.png" />
+    <None Remove="IMAGES\items\orb_of_venom.png" />
+    <None Remove="IMAGES\items\orchid_malevolence.png" />
+    <None Remove="IMAGES\items\overwhelming_blink.png" />
+    <None Remove="IMAGES\items\parasma.png" />
+    <None Remove="IMAGES\items\pavise.png" />
+    <None Remove="IMAGES\items\perseverance.png" />
+    <None Remove="IMAGES\items\phase_boots.png" />
+    <None Remove="IMAGES\items\phase_boots_2.png" />
+    <None Remove="IMAGES\items\phase_boots_3.png" />
+    <None Remove="IMAGES\items\phylactery.png" />
+    <None Remove="IMAGES\items\phylactery_2.png" />
+    <None Remove="IMAGES\items\phylactery_3.png" />
+    <None Remove="IMAGES\items\pipe_of_insight.png" />
+    <None Remove="IMAGES\items\platemail.png" />
+    <None Remove="IMAGES\items\point_booster.png" />
+    <None Remove="IMAGES\items\power_treads_agi.png" />
+    <None Remove="IMAGES\items\power_treads_int.png" />
+    <None Remove="IMAGES\items\power_treads_str.png" />
+    <None Remove="IMAGES\items\quelling_blade.png" />
+    <None Remove="IMAGES\items\radiance.png" />
+    <None Remove="IMAGES\items\radiance_2.png" />
+    <None Remove="IMAGES\items\radiance_3.png" />
+    <None Remove="IMAGES\items\radiance_4.png" />
+    <None Remove="IMAGES\items\reaver.png" />
+    <None Remove="IMAGES\items\refresher_orb.png" />
+    <None Remove="IMAGES\items\refresher_shard.png" />
+    <None Remove="IMAGES\items\revenants_brooch.png" />
+    <None Remove="IMAGES\items\ring_of_basilius.png" />
+    <None Remove="IMAGES\items\ring_of_health.png" />
+    <None Remove="IMAGES\items\ring_of_protection.png" />
+    <None Remove="IMAGES\items\ring_of_regen.png" />
+    <None Remove="IMAGES\items\ring_of_tarrasque.png" />
+    <None Remove="IMAGES\items\robe_of_the_magi.png" />
+    <None Remove="IMAGES\items\rod_of_atos.png" />
+    <None Remove="IMAGES\items\rod_of_atos_2.png" />
+    <None Remove="IMAGES\items\rod_of_atos_3.png" />
+    <None Remove="IMAGES\items\roshans_banner.png" />
+    <None Remove="IMAGES\items\royale_with_cheese.png" />
+    <None Remove="IMAGES\items\sacred_relic.png" />
+    <None Remove="IMAGES\items\sages_mask.png" />
+    <None Remove="IMAGES\items\sange.png" />
+    <None Remove="IMAGES\items\sange_and_yasha.png" />
+    <None Remove="IMAGES\items\satanic.png" />
+    <None Remove="IMAGES\items\satanic_2.png" />
+    <None Remove="IMAGES\items\satanic_3.png" />
+    <None Remove="IMAGES\items\scythe_of_vyse.png" />
+    <None Remove="IMAGES\items\shadow_amulet.png" />
+    <None Remove="IMAGES\items\shadow_blade.png" />
+    <None Remove="IMAGES\items\shawl.png" />
+    <None Remove="IMAGES\items\shivas_guard.png" />
+    <None Remove="IMAGES\items\silver_edge.png" />
+    <None Remove="IMAGES\items\skadi.png" />
+    <None Remove="IMAGES\items\skadi_2.png" />
+    <None Remove="IMAGES\items\skull_basher.png" />
+    <None Remove="IMAGES\items\slippers_of_agility.png" />
+    <None Remove="IMAGES\items\smoke_of_deceit.png" />
+    <None Remove="IMAGES\items\solar_crest.png" />
+    <None Remove="IMAGES\items\soul_booster.png" />
+    <None Remove="IMAGES\items\soul_ring.png" />
+    <None Remove="IMAGES\items\specialists_array.png" />
+    <None Remove="IMAGES\items\spirit_vessel.png" />
+    <None Remove="IMAGES\items\splintmail.png" />
+    <None Remove="IMAGES\items\staff_of_wizardry.png" />
+    <None Remove="IMAGES\items\swift_blink.png" />
+    <None Remove="IMAGES\items\talisman_of_evasion.png" />
+    <None Remove="IMAGES\items\tango.png" />
+    <None Remove="IMAGES\items\tiara_of_selemene.png" />
+    <None Remove="IMAGES\items\tranquil_boots.png" />
+    <None Remove="IMAGES\items\ultimate_orb.png" />
+    <None Remove="IMAGES\items\urn_of_shadows.png" />
+    <None Remove="IMAGES\items\vanguard.png" />
+    <None Remove="IMAGES\items\veil_of_discord.png" />
+    <None Remove="IMAGES\items\vitality_booster.png" />
+    <None Remove="IMAGES\items\vladmirs_offering.png" />
+    <None Remove="IMAGES\items\void_stone.png" />
+    <None Remove="IMAGES\items\voodoo_mask.png" />
+    <None Remove="IMAGES\items\ward_dispenser.png" />
+    <None Remove="IMAGES\items\ward_dispenser_sentry.png" />
+    <None Remove="IMAGES\items\ward_observer.png" />
+    <None Remove="IMAGES\items\ward_sentry.png" />
+    <None Remove="IMAGES\items\wind_lace.png" />
+    <None Remove="IMAGES\items\wind_waker.png" />
+    <None Remove="IMAGES\items\wind_waker_2.png" />
+    <None Remove="IMAGES\items\wind_waker_3.png" />
+    <None Remove="IMAGES\items\witch_blade.png" />
+    <None Remove="IMAGES\items\wizard_hat.png" />
+    <None Remove="IMAGES\items\wraith_band.png" />
+    <None Remove="IMAGES\items\yasha.png" />
+    <None Remove="IMAGES\items\yasha_and_kaya.png" />
     <None Remove="RESOURCES\CinzelFont\Cinzel-Black.ttf" />
     <None Remove="RESOURCES\CinzelFont\Cinzel-Bold.ttf" />
     <None Remove="RESOURCES\CinzelFont\Cinzel-ExtraBold.ttf" />
     <None Remove="RESOURCES\CinzelFont\Cinzel-Medium.ttf" />
     <None Remove="RESOURCES\CinzelFont\Cinzel-Regular.ttf" />
     <None Remove="RESOURCES\CinzelFont\Cinzel-SemiBold.ttf" />
+    <None Remove="TESSDATA\eng.traineddata" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="IMAGES\heroes\_defaulthero.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\_defaultitem.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\abaddon.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\alchemist.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\ancient_apparition.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\antimage.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\arc_warden.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\axe.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\bane.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\batrider.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\beastmaster.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\bloodseeker.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\bounty_hunter.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\brewmaster.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\bristleback.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\broodmother.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\centaur_warrunner.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\chaos_knight.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\chen.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\clinkz.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\clockwerk.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\crystal_maiden.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\dark_seer.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\dark_willow.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\dawnbreaker.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\dazzle.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\death_prophet.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\disruptor.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\doom.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\dragon_knight.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\drow_ranger.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\earthshaker.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\earth_spirit.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\elder_titan.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\ember_spirit.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\enchantress.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\enigma.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\faceless_void.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\natures_prophet.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\grimstroke.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\gyrocopter.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\hoodwink.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\huskar.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\invoker.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\io.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\jakiro.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\juggernaut.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\keeper_of_the_light.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\kez.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\kunkka.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\largo.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\legion_commander.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\leshrac.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\lich.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\lifestealer.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\lina.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\lion.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\lone_druid.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\luna.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\lycan.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\magnus.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\marci.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\mars.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\medusa.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\meepo.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\mirana.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\monkey_king.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\morphling.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\muerta.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\naga_siren.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\necrophos.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\night_stalker.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\nyx_assassin.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\ogre_magi.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\omniknight.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\oracle.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\outworld_destroyer.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\pangolier.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\phantom_assassin.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\phantom_lancer.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\phoenix.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\primal_beast.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\puck.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\pudge.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\pugna.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\queen_of_pain.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\razor.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\riki.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\ringmaster.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\rubick.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\sand_king.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\shadow_demon.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\shadow_fiend.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\shadow_shaman.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\silencer.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\skywrath_mage.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\slardar.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\slark.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\snapfire.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\sniper.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\spectre.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\spirit_breaker.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\storm_spirit.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\sven.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\techies.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\templar_assassin.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\terrorblade.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\tidehunter.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\timbersaw.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\tinker.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\tiny.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\treant_protector.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\troll_warlord.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\tusk.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\underlord.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\undying.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\ursa.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\vengeful_spirit.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\venomancer.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\viper.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\visage.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\void_spirit.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\warlock.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\weaver.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\windranger.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\winter_wyvern.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\witch_doctor.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\wraith_king.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\heroes\zeus.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\abyssal_blade.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\aegis.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\aeon_disk.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\aether_lens.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\aghanims_scepter.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\aghanims_scepter_2.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\aghanims_scepter_3.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\aghanims_scepter_4.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\arcane_blink.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\arcane_boots.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\armlet_of_mordiggian.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\armlet_of_mordiggian_2.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\assault_cuirass.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\band_of_elvenskin.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\battle_fury.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\belt_of_strength.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\black_king_bar.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\blades_of_attack.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\blade_mail.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\blade_mail_2.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\blade_mail_3.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\blade_mail_4.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\blade_of_alacrity.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\blight_stone.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\blink_dagger.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\blitz_knuckles.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\bloodstone.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\bloodthorn.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\blood_grenade.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\boots_of_bearing.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\boots_of_speed.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\boots_of_travel.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\boots_of_travel_2.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\boots_of_travel_3.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\bottle.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\bottle_arcane.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\bottle_bounty.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\bottle_doubledamage.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\bottle_empty.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\bottle_haste.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\bottle_illusion.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\bottle_invisibility.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\bottle_medium.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\bottle_regeneration.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\bottle_shield.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\bottle_small.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\bottle_water.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\bottle_xp.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\bracer.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\broadsword.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\buckler.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\butterfly.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\chainmail.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\chasm_stone.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\cheese.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\circlet.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\clarity.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\claymore.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\cloak.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\consecrated_wraps.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\cornucopia.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\crellas_crozier.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\crimson_guard.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\crown.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\crystalys.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\daedalus.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\daedalus_2.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\daedalus_3.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\dagon.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\dagon_2.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\dagon_3.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\dagon_4.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\dagon_5.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\demon_edge.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\desolator.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\diadem.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\diffusal_blade.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\disperser.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\divine_rapier.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\divine_rapier_alt.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\dragon_lance.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\drum_of_endurance.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\dust.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\eaglesong.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\echo_sabre.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\enchanted_mango.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\energy_booster.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\essence_distiller.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\eternal_shroud.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\ethereal_blade.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\eul.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\eul_2.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\eul_3.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\eul_4.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\eul_5.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\faerie_fire.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\falcon_blade.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\fluffy_hat.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\force_staff.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\force_staff_2.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\force_staff_3.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\force_staff_4.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\force_staff_5.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\force_staff_6.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\gauntlets_of_strength.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\gem_of_true_sight.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\ghost_scepter.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\gleipnir.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\glimmer_cape.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\gloves_of_haste.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\greater_healing_lotus.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\great_healing_lotus.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\guardian_greaves.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\hand_of_midas.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\hand_of_midas_2.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\harpoon.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\headdress.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\healing_lotus.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\healing_salve.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\heart_of_tarrasque.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\heavens_halberd.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\helm_of_iron_will.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\helm_of_the_dominator.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\helm_of_the_overlord.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\holy_locket.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\hurricane_pike.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\hurricane_pike_2.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\hurricane_pike_3.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\hydras_breath.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\hyperstone.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\infused_raindrop.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\iron_branch.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\javelin.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\kaya.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\kaya_and_sange.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\khanda.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\linkens_sphere.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\lotus_orb.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\maelstrom.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\maelstrom_2.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\maelstrom_3.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\mage_slayer.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\magic_stick.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\magic_wand.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\manta_style.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\manta_style_2.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\mantle_of_intelligence.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\mask_of_madness.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\mask_of_madness_2.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\mask_of_madness_3.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\mekansm.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\meteor_hammer.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\mithril_hammer.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\mjollnir.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\mjollnir_2.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\mjollnir_3.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\monkey_king_bar.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\moon_shard.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\morbid_mask.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\mystic_staff.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\nullifier.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\null_talisman.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\oblivion_staff.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\octarine_core.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\ogre_axe.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\orb_of_blight.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\orb_of_corrosion.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\orb_of_frost.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\orb_of_venom.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\orchid_malevolence.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\overwhelming_blink.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\parasma.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\pavise.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\perseverance.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\phase_boots.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\phase_boots_2.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\phase_boots_3.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\phylactery.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\phylactery_2.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\phylactery_3.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\pipe_of_insight.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\platemail.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\point_booster.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\power_treads_agi.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\power_treads_int.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\power_treads_str.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\quelling_blade.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\radiance.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\radiance_2.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\radiance_3.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\radiance_4.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\reaver.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\refresher_orb.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\refresher_shard.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\revenants_brooch.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\ring_of_basilius.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\ring_of_health.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\ring_of_protection.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\ring_of_regen.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\ring_of_tarrasque.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\robe_of_the_magi.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\rod_of_atos.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\rod_of_atos_2.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\rod_of_atos_3.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\roshans_banner.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\royale_with_cheese.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\sacred_relic.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\sages_mask.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\sange.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\sange_and_yasha.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\satanic.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\satanic_2.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\satanic_3.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\scythe_of_vyse.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\shadow_amulet.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\shadow_blade.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\shawl.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\shivas_guard.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\silver_edge.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\skadi.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\skadi_2.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\skull_basher.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\slippers_of_agility.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\smoke_of_deceit.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\solar_crest.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\soul_booster.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\soul_ring.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\specialists_array.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\spirit_vessel.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\splintmail.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\staff_of_wizardry.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\swift_blink.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\talisman_of_evasion.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\tango.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\tiara_of_selemene.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\tranquil_boots.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\ultimate_orb.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\urn_of_shadows.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\vanguard.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\veil_of_discord.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\vitality_booster.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\vladmirs_offering.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\void_stone.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\voodoo_mask.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\ward_dispenser.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\ward_dispenser_sentry.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\ward_observer.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\ward_sentry.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\wind_lace.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\wind_waker.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\wind_waker_2.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\wind_waker_3.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\witch_blade.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\wizard_hat.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\wraith_band.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\yasha.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="IMAGES\items\yasha_and_kaya.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TESSDATA\eng.traineddata">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
   </ItemGroup>
 
   <ItemGroup>
     <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
     <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="10.0.13" />
     <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="10.0.13" />
+    <PackageReference Include="OpenCvSharp4.Extensions" Version="4.13.0.20260627" />
+    <PackageReference Include="OpenCvSharp4.Windows" Version="4.13.0.20260627" />
+    <PackageReference Include="Tesseract" Version="5.2.0" />
   </ItemGroup>
 
   <ItemGroup>
