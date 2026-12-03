@@ -1,6 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using System.Windows.Media;
 
 namespace DOTA2EnemiesItemHolder.MODELS
 {
@@ -8,11 +6,20 @@ namespace DOTA2EnemiesItemHolder.MODELS
     {
         public int Id { get; set; }
         public int AbilitiesNumber { get; set; }
-        public bool HasShard { get; set; }
-        public bool HasScepter { get; set; }
         public string Name { get; set; } = string.Empty;
         public string ImagePath { get; set; } = string.Empty;
 
         public Hero() { }
+
+        public Hero Clone()
+        {
+            return new Hero()
+            {
+                Id = this.Id,
+                AbilitiesNumber = this.AbilitiesNumber,
+                Name = this.Name,
+                ImagePath = this.ImagePath
+            };
+        }
     }
 }

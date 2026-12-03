@@ -5,15 +5,15 @@ namespace DOTA2EnemiesItemHolder.WINDOWS
 {
     public partial class InventoryScanner : Window
     {
-        private InventoryScannerVM _inventoryScannerVM;
+        // private InventoryScannerVM _inventoryScannerVM;
 
         public InventoryScanner(MainWindowVM mainWindowVM)
         {
             InitializeComponent();
 
-            _inventoryScannerVM = new InventoryScannerVM(this, mainWindowVM);
+            // _inventoryScannerVM = new InventoryScannerVM(this, mainWindowVM);
 
-            DataContext = _inventoryScannerVM; 
+            DataContext = mainWindowVM.InventoryScannerVM;
         }
 
         private void Grid_MouseDown(object sender, MouseButtonEventArgs e)

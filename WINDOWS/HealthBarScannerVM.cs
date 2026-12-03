@@ -1,5 +1,7 @@
 ﻿using OpenCvSharp;
 using System.Drawing;
+using WinRect = System.Windows.Rect;
+using PixelFormat = System.Drawing.Imaging.PixelFormat;
 
 namespace DOTA2EnemiesItemHolder.WINDOWS
 {
@@ -7,25 +9,52 @@ namespace DOTA2EnemiesItemHolder.WINDOWS
     {
         private readonly double _height;
         private readonly double _width;
+        WinRect _rect;
 
-        public HealthBarScannerVM(HealthBarScanner healthBarScanner, MainWindowVM mainWindowVM)
+        public HealthBarScannerVM(MainWindowVM mainWindowVM)
         {
             // Высота и ширина окна из HealthBarScanner
             _height = 40;
             _width = 20;
 
             // Расположение слота с полоской здоровья
-            System.Windows.Rect rect = GetRect(mainWindowVM);
-
-            // Получение скриншота из слота
-            Bitmap imageHealth = CaptureScreenRegion(rect);
-
-            // Проверяем, противник ли это
-            bool? IsEnemy = IsEnemyScan(OpenCvSharp.Extensions.BitmapConverter.ToMat(imageHealth));
+            _rect = GetRect(mainWindowVM);
         }
 
-        // Поиск Border со шкалой здоровья
-        private System.Windows.Rect GetRect(MainWindowVM mainWindowVM)
+        public async Task<bool?> HealthBarTask(Bitmap screen)
+        {
+            Rectangle srcRect = new((int)_rect.X, (int)_rect.Y, (int)_rect.Width, (int)_rect.Height);
+
+            using Bitmap imageHealth = screen.Clone(srcRect, PixelFormat.Format32bppArgb);
+
+            using Mat matImageHealth = OpenCvSharp.Extensions.BitmapConverter.ToMat(imageHealth);
+
+            return IsEnemyScan(matImageHealth);
+        }
+
+        private static bool IsEnemyScan(Mat src)
+        {
+            using Mat bgr = src.Channels() == 4 ? new Mat() : src;
+            if (src.Channels() == 4)
+                Cv2.CvtColor(src, bgr, ColorConversionCodes.BGRA2BGR);
+
+            using Mat hsv = new();
+            Cv2.CvtColor(bgr, hsv, ColorConversionCodes.BGR2HSV);
+
+            using Mat maskSv = new();
+            Cv2.InRange(hsv, new Scalar(0, 80, 50), new Scalar(180, 255, 255), maskSv);
+
+            using Mat red1 = new(), red2 = new(), redMask = new();
+            Cv2.InRange(hsv, new Scalar(0, 0, 0), new Scalar(10, 255, 255), red1);
+            Cv2.InRange(hsv, new Scalar(170, 0, 0), new Scalar(180, 255, 255), red2);
+            Cv2.BitwiseOr(red1, red2, redMask);
+            Cv2.BitwiseAnd(redMask, maskSv, redMask);
+
+            int redPixels = Cv2.CountNonZero(redMask);
+            int threshold = (int)(hsv.Total() * 0.005);
+            return redPixels > threshold;
+        }                                           // ПРОВЕКА ЦВЕТА ПОЛОСКИ НА КРАСНЫЙ ИЛИ ЗЕЛЕНЫЙ
+        private WinRect GetRect(MainWindowVM mainWindowVM)
         {
             // Позиция сканера из конфига
             double left = mainWindowVM.Config.HealtBarScanner_Left;
@@ -36,68 +65,9 @@ namespace DOTA2EnemiesItemHolder.WINDOWS
             double slotTop = top + headerHeight;
             double slotHeight = _height - headerHeight;
 
-            System.Windows.Rect rect = new System.Windows.Rect(left, slotTop, _width, slotHeight);
+            WinRect rect = new(left, slotTop, _width, slotHeight);
 
             return rect;
-        }
-
-        // Создание скриншота экрана из области
-        public Bitmap CaptureScreenRegion(System.Windows.Rect rect)
-        {
-            Bitmap bmp = new Bitmap((int)rect.Width, (int)rect.Height, System.Drawing.Imaging.PixelFormat.Format32bppArgb);
-
-            using (Graphics g = Graphics.FromImage(bmp))
-            {
-                g.CopyFromScreen(
-                    (int)rect.X,
-                    (int)rect.Y,
-                    0,
-                    0,
-                    new System.Drawing.Size((int)rect.Width, (int)rect.Height),
-                    CopyPixelOperation.SourceCopy
-                );
-            }
-
-            return bmp;
-        }
-
-        // Проверка цвета полоски здоровья (красность или зеленость)
-        private bool? IsEnemyScan(Mat src)
-        {
-            using Mat hsv = new Mat();
-            using Mat bgr = new Mat();
-
-            if (src.Channels() == 4)
-            {
-                Cv2.CvtColor(src, bgr, ColorConversionCodes.BGRA2BGR);
-                Cv2.CvtColor(bgr, hsv, ColorConversionCodes.BGR2HSV);
-            }
-            else
-            {
-                Cv2.CvtColor(src, hsv, ColorConversionCodes.BGR2HSV);
-            }
-
-            using Mat redMask1 = new Mat();
-            using Mat redMask2 = new Mat();
-            using Mat redMask = new Mat();
-            using Mat greenMask = new Mat();
-
-            Cv2.InRange(hsv, new Scalar(0, 80, 50), new Scalar(10, 255, 255), redMask1);
-            Cv2.InRange(hsv, new Scalar(170, 80, 50), new Scalar(180, 255, 255), redMask2);
-            Cv2.BitwiseOr(redMask1, redMask2, redMask);
-
-            Cv2.InRange(hsv, new Scalar(35, 80, 50), new Scalar(90, 255, 255), greenMask);
-
-            int redCount = Cv2.CountNonZero(redMask);
-            int greenCount = Cv2.CountNonZero(greenMask);
-
-            if (redCount > greenCount)
-                return true;
-
-            if (greenCount > redCount)
-                return false;
-
-            return null;
-        }
+        }                                 // ПОИСК BORDER СО ШКАЛОЙ ЗДОРОВЬЯ
     }
 }

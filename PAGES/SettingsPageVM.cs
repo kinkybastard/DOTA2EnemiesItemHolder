@@ -24,7 +24,7 @@ namespace DOTA2EnemiesItemHolder.PAGES
         private readonly DefaultConfig _сonfig;
         private readonly InventoryScanner _inventoryScanner;
         private readonly HealthBarScanner _healthBarScanner;
-        private readonly HeroNameScanner _heroNameScanner;
+        private readonly SpellScanner _spellScanner;
         private readonly MainWindowVM _mainWindowVM;
         private const double MaxSliderValue = 8.0; // в слайдере MaxSliderValue - 2
         public SettingsPageVM(MainWindowVM mainWindowVM)
@@ -32,12 +32,9 @@ namespace DOTA2EnemiesItemHolder.PAGES
             _mainWindowVM = mainWindowVM;
             _сonfig = _mainWindowVM.Config;
 
-            //// Загрузка конфига
-            //_defaultConfig = ConfigService.Load();
-
             _inventoryScanner = _mainWindowVM.InventoryScanner;
             _healthBarScanner = _mainWindowVM.HealthBarScanner;
-            _heroNameScanner = _mainWindowVM.HeroNameScanner;
+            _spellScanner = _mainWindowVM.SpellScanner;
 
             // Прозрачность для слайдера
             Opacity = MaxSliderValue - (_сonfig.WindowOpacity * MaxSliderValue);
@@ -49,7 +46,8 @@ namespace DOTA2EnemiesItemHolder.PAGES
         {
             _inventoryScanner.Show();
             _healthBarScanner.Show();
-            _heroNameScanner.Show();
+            _spellScanner.Show();
+
 
             SaveScannersForeground = Brushes.White;
             SaveScannersText = "Save Scanners";
@@ -64,13 +62,13 @@ namespace DOTA2EnemiesItemHolder.PAGES
             _сonfig.InventoryScanner_Width = _inventoryScanner.Width;
             _сonfig.InventoryScanner_Height = _inventoryScanner.Height;
 
-            _сonfig.HeroNameScanner_Left = _heroNameScanner.Left;
-            _сonfig.HeroNameScanner_Top = _heroNameScanner.Top;
-            _сonfig.HeroNameScanner_Width = _heroNameScanner.Width;
-            _сonfig.HeroNameScanner_Height = _heroNameScanner.Height;
-
             _сonfig.HealtBarScanner_Left = _healthBarScanner.Left;
             _сonfig.HealtBarScanner_Top = _healthBarScanner.Top;
+
+            _сonfig.SpellScanner_Left = _spellScanner.Left;
+            _сonfig.SpellScanner_Top = _spellScanner.Top;
+            _сonfig.SpellScanner_Width = _spellScanner.Width;
+            _сonfig.SpellScanner_Height = _spellScanner.Height;
 
             ConfigService.Save(_сonfig);
 
@@ -78,8 +76,8 @@ namespace DOTA2EnemiesItemHolder.PAGES
             SaveScannersText = "Done";
 
             _inventoryScanner.Hide();
-            _heroNameScanner.Hide();
             _healthBarScanner.Hide();
+            _spellScanner.Hide();
         }
 
         // Прозрачность изменилась

@@ -5,16 +5,14 @@ namespace DOTA2EnemiesItemHolder
 {
     public partial class MainWindow : Window
     {
-        // Страница настроек
-        private readonly PAGES.SettingsPage _settingsPage;
         private readonly MainWindowVM _mainWindowVM;
+        bool _appIsMinimized = false;
 
         public MainWindow()
         {
             InitializeComponent();
 
-           _mainWindowVM = new MainWindowVM();
-            _settingsPage = new PAGES.SettingsPage(_mainWindowVM);
+            _mainWindowVM = new MainWindowVM(this);
 
             DataContext = _mainWindowVM;
         }
@@ -32,10 +30,23 @@ namespace DOTA2EnemiesItemHolder
             Application.Current.Shutdown();
         }
 
-        // Переход на страницу Settings
-        private void BU_OpenSettingsPage(object sender, RoutedEventArgs e)
+        private void BU_HideApp(object sender, RoutedEventArgs e)
         {
-            CurrentPage.Content = _settingsPage;
+            if (_appIsMinimized == false)
+            {
+                CurrentPage.Visibility = Visibility.Collapsed;
+                Height = 40; // Высота верхней панели
+
+                _appIsMinimized = true;
+            }
+            else
+            {
+                CurrentPage.Visibility = Visibility.Visible;
+                Height = 265; // Высота страницы и верхней панели
+
+                _appIsMinimized= false;
+            }
+
         }
     }
 }

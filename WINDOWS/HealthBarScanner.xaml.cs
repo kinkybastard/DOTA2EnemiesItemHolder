@@ -5,15 +5,15 @@ namespace DOTA2EnemiesItemHolder.WINDOWS
 {
     public partial class HealthBarScanner : Window
     {
-        private HealthBarScannerVM _healthBarScannerVM;
+        // private HealthBarScannerVM _healthBarScannerVM;
 
         public HealthBarScanner(MainWindowVM mainWindowVM)
         {
             InitializeComponent();
 
-            _healthBarScannerVM = new HealthBarScannerVM(this, mainWindowVM);
+            // _healthBarScannerVM = new HealthBarScannerVM(this, mainWindowVM);
 
-            DataContext = _healthBarScannerVM;
+            DataContext = mainWindowVM.HealthBarScannerVM;
         }
 
         private void Grid_MouseDown(object sender, MouseButtonEventArgs e)

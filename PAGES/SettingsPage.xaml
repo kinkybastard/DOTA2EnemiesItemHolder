@@ -8,7 +8,7 @@
       
       FontFamily="pack://application:,,,/RESOURCES/CinzelFont/#Cinzel"
       
-      d:DesignHeight="158" d:DesignWidth="398">
+      d:DesignHeight="227" d:DesignWidth="415">
 
     <Grid>
         <Grid.ColumnDefinitions>
@@ -27,7 +27,7 @@
 
         <!-- ЛЕВАЯ ЧАСТЬ -->
         <!-- Кнопки взаимодествия со сканерами -->
-        <StackPanel Grid.Column="0" Grid.Row="1" Orientation="Vertical" HorizontalAlignment="Center" Margin="0,20,0,20">
+        <StackPanel Grid.Column="0" Grid.Row="1" Orientation="Vertical" HorizontalAlignment="Center" Margin="0,10,0,20">
             <Button Command="{Binding EditScannersCommand}" Background="#1A1A1A" Foreground="White" Content="Edit Scanners" Padding="5" Margin="0,0,0,10"/>
             <Button Command="{Binding SaveScannersCommand}" Background="#1A1A1A" Foreground="{Binding SaveScannersForeground}" Content="{Binding SaveScannersText}" Padding="5"/>
         </StackPanel>
@@ -38,14 +38,7 @@
             <!-- Прозрачность окна -->
             <StackPanel Orientation="Vertical">
                 <TextBlock Text="Opacity" FontSize="16" Foreground="White"/>
-                <Slider Width="150" Value="{Binding Opacity}" Maximum="6" IsSnapToTickEnabled="True" TickPlacement="BottomRight" Margin="0,5,0,10"/>
-            </StackPanel>
-
-            <!-- Предметы союзников -->
-            <StackPanel Orientation="Vertical">
-                <TextBlock Text="Hold allies' items" FontSize="16" Foreground="White"/>
-                <!-- IsEnabledChanged -->
-                <CheckBox Margin="0,5,0,0"/>
+                <Slider Width="200" Value="{Binding Opacity}" Maximum="6" IsSnapToTickEnabled="True" TickPlacement="BottomRight" Margin="0,5,0,10"/>
             </StackPanel>
 
         </StackPanel>

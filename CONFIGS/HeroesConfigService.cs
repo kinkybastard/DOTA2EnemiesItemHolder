@@ -19,7 +19,6 @@ namespace DOTA2EnemiesItemHolder.CONFIGS
                     Directory.CreateDirectory(directory);
                 }
 
-                // Создаем НОВЫЙ ЭКЗЕМПЛЯР, который заполнит свой список в конструкторе
                 var defaultConfig = new HeroesConfig();
 
                 Save(defaultConfig);

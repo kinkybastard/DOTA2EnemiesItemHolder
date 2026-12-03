@@ -4,13 +4,115 @@
       xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
       xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
       xmlns:local="clr-namespace:DOTA2EnemiesItemHolder.PAGES"
+      xmlns:helpers="clr-namespace:DOTA2EnemiesItemHolder.HELPERS"
       mc:Ignorable="d" 
       
       FontFamily="pack://application:,,,/RESOURCES/CinzelFont/#Cinzel"
-      
-      d:DesignHeight="158" d:DesignWidth="398">
 
-    <Grid>
+      Background="Transparent">
+
+    <Page.Resources>
+        <helpers:ImageConverter x:Key="ImageConverter"/>
+        <helpers:TimeConverter x:Key="TimeConverter"/>
+    </Page.Resources>
+
+    <!-- ПР -->
+    <DataGrid ItemsSource="{Binding Enemies}"
+              
+              HeadersVisibility="None"
+              VerticalScrollBarVisibility="Disabled"
+              ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+              ScrollViewer.VerticalScrollBarVisibility="Disabled"
+              BorderThickness="0"
+              RowBackground="Transparent"
+              AutoGenerateColumns="False"
+
+              IsEnabled="False"
+              GridLinesVisibility="None"
+              RowHeight="45"
+              Background="Transparent">
+              <!-- GridLinesVisibility="Horizontal" -->
+              <!-- HorizontalGridLinesBrush="SaddleBrown" -->
+
+        <DataGrid.Columns>
+            <DataGridTemplateColumn Width="80">
+                <DataGridTemplateColumn.CellTemplate>
+                    <DataTemplate>
+                        <Image Source="{Binding Hero.ImagePath, Converter={StaticResource ImageConverter}}" Stretch="Uniform" Margin="-3,-1,0,-1"/>
+                    </DataTemplate>
+                </DataGridTemplateColumn.CellTemplate>
+            </DataGridTemplateColumn>
+
+            <DataGridTemplateColumn Width="0">
+                <DataGridTemplateColumn.CellTemplate>
+                    <DataTemplate>
+
+                    </DataTemplate>
+                </DataGridTemplateColumn.CellTemplate>
+            </DataGridTemplateColumn>
+
+            <DataGridTemplateColumn Width="45">
+                <DataGridTemplateColumn.CellTemplate>
+                    <DataTemplate>
+                        <Image Source="{Binding Items[0].Path, Converter={StaticResource ImageConverter}}" Stretch="Uniform" Margin="-12,0,10,0"/>
+                    </DataTemplate>
+                </DataGridTemplateColumn.CellTemplate>
+            </DataGridTemplateColumn>
+
+            <DataGridTemplateColumn Width="45">
+                <DataGridTemplateColumn.CellTemplate>
+                    <DataTemplate>
+                        <Image Source="{Binding Items[1].Path, Converter={StaticResource ImageConverter}}" Stretch="Uniform" Margin="-12,0,10,0"/>
+                    </DataTemplate>
+                </DataGridTemplateColumn.CellTemplate>
+            </DataGridTemplateColumn>
+
+            <DataGridTemplateColumn Width="45">
+                <DataGridTemplateColumn.CellTemplate>
+                    <DataTemplate>
+                        <Image Source="{Binding Items[2].Path, Converter={StaticResource ImageConverter}}" Stretch="Uniform" Margin="-12,0,10,0"/>
+                    </DataTemplate>
+                </DataGridTemplateColumn.CellTemplate>
+            </DataGridTemplateColumn>
+
+            <DataGridTemplateColumn Width="45">
+                <DataGridTemplateColumn.CellTemplate>
+                    <DataTemplate>
+                        <Image Source="{Binding Items[3].Path, Converter={StaticResource ImageConverter}}" Stretch="Uniform" Margin="-12,0,10,0"/>
+                    </DataTemplate>
+                </DataGridTemplateColumn.CellTemplate>
+            </DataGridTemplateColumn>
+
+            <DataGridTemplateColumn Width="45">
+                <DataGridTemplateColumn.CellTemplate>
+                    <DataTemplate>
+                        <Image Source="{Binding Items[4].Path, Converter={StaticResource ImageConverter}}" Stretch="Uniform" Margin="-12,0,10,0"/>
+                    </DataTemplate>
+                </DataGridTemplateColumn.CellTemplate>
+            </DataGridTemplateColumn>
+
+            <DataGridTemplateColumn Width="45">
+                <DataGridTemplateColumn.CellTemplate>
+                    <DataTemplate>
+                        <Image Source="{Binding Items[5].Path, Converter={StaticResource ImageConverter}}" Stretch="Uniform" Margin="-12,0,10,0"/>
+                    </DataTemplate>
+                </DataGridTemplateColumn.CellTemplate>
+            </DataGridTemplateColumn>
+
+            <DataGridTemplateColumn Width="*">
+                <DataGridTemplateColumn.CellTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding Countdown, Converter={StaticResource TimeConverter}}" FontSize="14" Margin="-4,10,0,0"/>
+                    </DataTemplate>
+                </DataGridTemplateColumn.CellTemplate>
+            </DataGridTemplateColumn>
+
+
+
+        </DataGrid.Columns>
+    </DataGrid>
+    
+    <!--<Grid>
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="80"/>
             <ColumnDefinition Width="*"/>
@@ -23,8 +125,5 @@
             <RowDefinition Height="*"/>
             <RowDefinition Height="*"/>
         </Grid.RowDefinitions>
-        
-        
-        
-    </Grid>
+    </Grid>-->
 </Page>
