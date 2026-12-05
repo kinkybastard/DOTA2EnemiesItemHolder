@@ -1,3 +1,5 @@
+[EN](https://github.com/kinkybastard/DOTA2EnemiesItemHolder/blob/master/README.md) | [RU](https://github.com/kinkybastard/DOTA2EnemiesItemHolder/blob/master/README_RU.md)
+
 # DOTA2EnemiesItemHolder
 Приложение сканирует содержимое инвентаря выбранного противника и сохраняет найденные предметы. Справа от записи героя находится секундомер, показывающий, сколько времени прошло с момента последнего сканирования персонажа.
 
