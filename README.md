@@ -1,3 +1,5 @@
+[EN](https://github.com/kinkybastard/DOTA2EnemiesItemHolder/blob/master/README.md) | [RU](https://github.com/kinkybastard/DOTA2EnemiesItemHolder/blob/master/README_RU.md)
+
 # DOTA2EnemiesItemHolder
 This application scans the contents of opponents' inventories and stores the items it finds. To the right of each hero's entry, there is a timer that shows how much time has elapsed since the last scan.
 
