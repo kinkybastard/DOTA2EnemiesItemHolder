@@ -137,7 +137,9 @@ namespace DOTA2EnemiesItemHolder.CONFIGS
                 new Hero { Id = 126, AbilitiesNumber = 4, Name = "WITCHDOCTOR", ImagePath = "IMAGES/heroes/witch_doctor.png"},
                 new Hero { Id = 127, AbilitiesNumber = 4, Name = "WRAITHKING", ImagePath = "IMAGES/heroes/wraith_king.png"},
                 new Hero { Id = 128, AbilitiesNumber = 4, Name = "ZEUS", ImagePath = "IMAGES/heroes/zeus.png"},
+                new Hero { Id = 129, AbilitiesNumber = 4, Name = "BEX", ImagePath = "IMAGES/heroes/bex.png"},
             ];
         }
     }
+
 }
